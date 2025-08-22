@@ -1,4 +1,4 @@
-### LetzBinge - Web based Realtime Media Player
+### MovieMates - Web based Realtime Media Player
 
 Web application enabling remote users to connect and watch local media files together in real-time synchronisation.
 
